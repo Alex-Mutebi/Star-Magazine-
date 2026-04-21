@@ -1,0 +1,6 @@
+{
+  "name": "Star Magazine Opinion Poll 2026",
+  "description": "The official opinion poll for Star Magazine 2026. Features secure voting, password-protected results, and live data integration via Google Apps Script.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

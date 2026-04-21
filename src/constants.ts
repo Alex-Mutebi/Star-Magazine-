@@ -1,0 +1,23 @@
+export const CATEGORIES = [
+  { id: 'outstanding_students', title: '🏆 Outstanding Students', options: ['Emma Johnson', 'Michael Chen', 'Sarah Williams', 'James Wilson'] },
+  { id: 'top_celebrities', title: '🌟 Top International Celebrities', options: ['Taylor Swift', 'The Weeknd', 'Zendaya', 'Drake'] },
+  { id: 'best_hangouts', title: '🎯 Best Hangouts', options: ['The Hub', 'Central Park', 'Lake Side', 'Food Court'] },
+  { id: 'outstanding_ladies', title: '👑 Outstanding Ladies', options: ['Jane Doe', 'Mary Smith', 'Linda Brown', 'Patricia White'] },
+  { id: 'anticipated_events', title: '🎊 Most Anticipated Events', options: ['Prom Night', 'Sports Day', 'Music Fest', 'Final Game'] },
+  { id: 'dreaded_experience', title: '😱 Most Dreaded Experience', options: ['Surprise Test', 'Early Morning', 'Broken WiFi', 'Heavy Homework'] },
+  { id: 'favourite_snack', title: '🍿 Favourite Snack', options: ['Popcorn', 'Hot Dog', 'Nachos', 'Cookie'] },
+  { id: 'best_school_team', title: '🏅 Best School Team', options: ['Basketball', 'Football', 'Debate', 'Coding'] },
+  { id: 'non_teaching_staff', title: '💼 Popular Staff', options: ['Coach Carter', 'Chef Mario', 'Librarian Lee', 'Janitor Joe'] },
+  { id: 'anticipated_projects', title: '🚀 Most Anticipated Projects', options: ['Solar Car', 'AI Chatbot', 'Modern Garden', 'School App'] },
+  { id: 'best_combos', title: '🤝 Best Combos', options: ['Coffee & Donuts', 'Sun & Beach', 'Music & Rain', 'Books & Tea'] },
+  { id: 'binge_bait', title: '📺 Ultimate Binge Bait', options: ['Documentaries', 'Reality TV', 'Classic Sitcoms', 'Modern Drama'] },
+  { id: 'dream_careers', title: '💼 Dream Careers', options: ['Astronaut', 'Artist', 'CEO', 'Developer'] },
+  { id: 'study_tactics', title: '📚 Study Tactics', options: ['Pomodoro', 'Group Study', 'Night Owl', 'Flashcards'] },
+  { id: 'baddest_movies', title: '🎥 Baddest Movies', options: ['Blockbuster A', 'Indie Hits', 'Classic Horror', 'Sci-Fi Epic'] },
+  { id: 'best_series', title: '📺 Best Series', options: ['Comedy Series', 'Mystery Show', 'Action Thriller', 'Animation'] },
+  { id: 'flop_of_year', title: '💔 Flop of the Year', options: ['Overhyped Game', 'Bad Weather', 'Cancelled Trip', 'Failed Tech'] },
+  { id: 'outstanding_old_student', title: '🎓 Outstanding Alumni', options: ['Alumni A', 'Alumni B', 'Alumni C', 'Alumni D'] },
+  { id: 'borrowed_book', title: '📖 Most Borrowed Book', options: ['Novel X', 'History Y', 'Science Z', 'Poetry K'] },
+  { id: 'memorable_experiences', title: '✨ Memorable Experiences', options: ['School Trip', 'Winning Goal', 'First Prize', 'Graduation'] },
+  { id: 'favourite_spots', title: '🌍 Favourite Spots', options: ['Library', 'Garden', 'Roof Top', 'Cafeteria'] }
+];
